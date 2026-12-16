@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.ruff_cache/
+
+# Browser captures contain credentials and session tokens
+*.har
+
+# Local Compose environment may hold credentials
+.env
+secrets/

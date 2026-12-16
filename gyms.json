@@ -1,0 +1,490 @@
+[
+  {
+    "name": "FitX Aachen-Europaplatz",
+    "id": 1524514070
+  },
+  {
+    "name": "FitX - Aachen-Mitte",
+    "id": 3530938580
+  },
+  {
+    "name": "FitX Arnsberg",
+    "id": 1553788190
+  },
+  {
+    "name": "FitX Augsburg-Lechhausen",
+    "id": 1623976190
+  },
+  {
+    "name": "FitX Berlin-Alexanderplatz",
+    "id": 1220313650
+  },
+  {
+    "name": "FitX Berlin-Biesdorf",
+    "id": 1215763710
+  },
+  {
+    "name": "FitX Berlin-East Side Mall",
+    "id": 1215876800
+  },
+  {
+    "name": "FitX Berlin-Hellersdorf",
+    "id": 1230340340
+  },
+  {
+    "name": "FitX Berlin-Ku'damm",
+    "id": 1248696240
+  },
+  {
+    "name": "FitX Berlin-Landsberger Allee",
+    "id": 1213140450
+  },
+  {
+    "name": "FitX Berlin-Moabit",
+    "id": 1229908410
+  },
+  {
+    "name": "FitX Berlin-Schillerpark",
+    "id": 3632919510
+  },
+  {
+    "name": "FitX Berlin-Schöneberg",
+    "id": 1248879230
+  },
+  {
+    "name": "FitX Berlin-Spandau",
+    "id": 1279098700
+  },
+  {
+    "name": "FitX Berlin-Südkreuz",
+    "id": 1229910330
+  },
+  {
+    "name": "FitX Berlin-Tempelhof",
+    "id": 1233337120
+  },
+  {
+    "name": "FitX Berlin-Tierpark",
+    "id": 2055401420
+  },
+  {
+    "name": "FitX Berlin-Waidmannslust",
+    "id": 1273127920
+  },
+  {
+    "name": "FitX Bielefeld-Mitte",
+    "id": 1516366190
+  },
+  {
+    "name": "FitX Bielefeld-Sieker",
+    "id": 1523092370
+  },
+  {
+    "name": "FitX Böblingen-Zentrum",
+    "id": 3234130490
+  },
+  {
+    "name": "FitX Bochum-Harpen",
+    "id": 1427523240
+  },
+  {
+    "name": "FitX Bochum-Innenstadt",
+    "id": 1428500030
+  },
+  {
+    "name": "FitX Bochum-Riemke",
+    "id": 1429801720
+  },
+  {
+    "name": "FitX Bochum-Wattenscheid",
+    "id": 1433998720
+  },
+  {
+    "name": "FitX Bonn-Duisdorf",
+    "id": 1552783050
+  },
+  {
+    "name": "FitX Bottrop-Stadtmitte",
+    "id": 1374394440
+  },
+  {
+    "name": "FitX Bremen-Mitte",
+    "id": 1265461450
+  },
+  {
+    "name": "FitX Bremen-Oslebshausen",
+    "id": 1264897590
+  },
+  {
+    "name": "FitX Bremen-Walle",
+    "id": 1264955900
+  },
+  {
+    "name": "FitX Bremerhaven-Geestemünde",
+    "id": 1264928990
+  },
+  {
+    "name": "FitX Chemnitz-Kaßberg",
+    "id": 1481805740
+  },
+  {
+    "name": "FitX Dorsten",
+    "id": 1373069440
+  },
+  {
+    "name": "FitX Dortmund-Kley",
+    "id": 1590312670
+  },
+  {
+    "name": "FitX Dortmund-Nordstadt",
+    "id": 1667760000
+  },
+  {
+    "name": "FitX Dortmund-Phoenix See",
+    "id": 1592767700
+  },
+  {
+    "name": "FitX Dresden-Freiberger Straße",
+    "id": 1481220270
+  },
+  {
+    "name": "FitX Duisburg-Hafen",
+    "id": 1514213190
+  },
+  {
+    "name": "FitX Duisburg-Hamborn",
+    "id": 1516124100
+  },
+  {
+    "name": "FitX Duisburg-Rheinhausen",
+    "id": 1515430660
+  },
+  {
+    "name": "FitX Düren-Birkesdorf",
+    "id": 1516485180
+  },
+  {
+    "name": "FitX Düsseldorf-Derendorf",
+    "id": 1376493730
+  },
+  {
+    "name": "FitX Düsseldorf-Flingern",
+    "id": 1375224210
+  },
+  {
+    "name": "FitX Düsseldorf-Friedrichstadt",
+    "id": 3632913840
+  },
+  {
+    "name": "FitX Düsseldorf-Holthausen",
+    "id": 1385591270
+  },
+  {
+    "name": "FitX Düsseldorf-Lörick",
+    "id": 1376484290
+  },
+  {
+    "name": "FitX Erfurt-Daberstedt",
+    "id": 1480289020
+  },
+  {
+    "name": "FitX Essen-Bergerhausen",
+    "id": 1484699660
+  },
+  {
+    "name": "FitX Essen-Limbecker Platz",
+    "id": 1482041450
+  },
+  {
+    "name": "FitX Essen-Nordviertel",
+    "id": 1667769010
+  },
+  {
+    "name": "FitX Fürth-Hardhöhe",
+    "id": 1623981330
+  },
+  {
+    "name": "FitX Gelsenkirchen-Erle",
+    "id": 1426852330
+  },
+  {
+    "name": "FitX Gelsenkirchen-Heßler",
+    "id": 1435638360
+  },
+  {
+    "name": "FitX Gelsenkirchen-Mitte",
+    "id": 1426598670
+  },
+  {
+    "name": "FitX Gießen-Innenstadt",
+    "id": 1624337880
+  },
+  {
+    "name": "FitX Gladbeck-Mitte",
+    "id": 1480610980
+  },
+  {
+    "name": "FitX Grevenbroich",
+    "id": 1332122420
+  },
+  {
+    "name": "FitX Gütersloh-Innenstadt",
+    "id": 1553159200
+  },
+  {
+    "name": "FitX Hagen-Mitte",
+    "id": 1592309470
+  },
+  {
+    "name": "FitX Hamburg-Airport",
+    "id": 1313511450
+  },
+  {
+    "name": "FitX Hamburg-Altona",
+    "id": 1292144220
+  },
+  {
+    "name": "FitX Hamburg-Bahrenfeld",
+    "id": 1292295470
+  },
+  {
+    "name": "FitX Hamburg-Steilshoop",
+    "id": 1316996270
+  },
+  {
+    "name": "FitX Hamm-Mitte",
+    "id": 1554485420
+  },
+  {
+    "name": "FitX Hannover-Linden",
+    "id": 3632893600
+  },
+  {
+    "name": "FitX Hannover-Vahrenheide",
+    "id": 1293961110
+  },
+  {
+    "name": "FitX Herten",
+    "id": 2427628640
+  },
+  {
+    "name": "FitX Hilden",
+    "id": 2203396090
+  },
+  {
+    "name": "FitX Iserlohn-Seilersee",
+    "id": 1587894050
+  },
+  {
+    "name": "FitX Jena-Burgau",
+    "id": 1514576250
+  },
+  {
+    "name": "FitX Kaiserslautern-Innenstadt",
+    "id": 2364456140
+  },
+  {
+    "name": "FitX Karlsruhe-Oststadt",
+    "id": 2427631260
+  },
+  {
+    "name": "FitX Kiel Gaarden-Süd",
+    "id": 1293861920
+  },
+  {
+    "name": "FitX Koblenz-Lützel",
+    "id": 1623585140
+  },
+  {
+    "name": "FitX Krefeld-Inrath",
+    "id": 1331124760
+  },
+  {
+    "name": "FitX Krefeld-Oppum",
+    "id": 1339464490
+  },
+  {
+    "name": "FitX Leipzig Mockau-Süd",
+    "id": 1487098870
+  },
+  {
+    "name": "FitX Leipzig-Neulindenau",
+    "id": 1481071460
+  },
+  {
+    "name": "FitX - Leverkusen-Wiesdorf",
+    "id": 3530929410
+  },
+  {
+    "name": "FitX Lübeck-St. Lorenz Nord",
+    "id": 1293643060
+  },
+  {
+    "name": "FitX Ludwigshafen-Nord",
+    "id": 1587147290
+  },
+  {
+    "name": "FitX Magdeburg-Sudenburg",
+    "id": 1514610160
+  },
+  {
+    "name": "FitX Mainz-Hechtsheim",
+    "id": 1633404180
+  },
+  {
+    "name": "FitX Mainz-Mombach",
+    "id": 3633205570
+  },
+  {
+    "name": "FitX Mannheim-Almenhof",
+    "id": 2678572860
+  },
+  {
+    "name": "FitX Mannheim-Käfertal",
+    "id": 3632927350
+  },
+  {
+    "name": "FitX Minden-Innenstadt",
+    "id": 1563346160
+  },
+  {
+    "name": "FitX Mönchengladbach-Rheydt",
+    "id": 1331119450
+  },
+  {
+    "name": "FitX Mönchengladbach-Waldhausen",
+    "id": 1334574100
+  },
+  {
+    "name": "FitX Mülheim-Stadtmitte",
+    "id": 1426664210
+  },
+  {
+    "name": "FitX München-Lenbachplatz",
+    "id": 1623981580
+  },
+  {
+    "name": "FitX München-Neuperlach",
+    "id": 1624863530
+  },
+  {
+    "name": "FitX München Schwabing-Freimann",
+    "id": 1634568470
+  },
+  {
+    "name": "FitX München Sendling-Westpark",
+    "id": 1633727250
+  },
+  {
+    "name": "FitX Münster-Berg Fidel",
+    "id": 1667392850
+  },
+  {
+    "name": "FitX Münster-Kinderhaus",
+    "id": 1552635000
+  },
+  {
+    "name": "FitX Musterdorf (Teststudio 02)",
+    "id": 1210301920
+  },
+  {
+    "name": "FitX Musterstadt (Teststudio 01)",
+    "id": 1210013890
+  },
+  {
+    "name": "FitX Neuss-Innenstadt",
+    "id": 1373409550
+  },
+  {
+    "name": "FitX Nürnberg-Maxfeld",
+    "id": 1656092560
+  },
+  {
+    "name": "FitX Nürnberg-Zabo",
+    "id": 1656548120
+  },
+  {
+    "name": "FitX Oberhausen-Marienviertel",
+    "id": 1431667260
+  },
+  {
+    "name": "FitX Osnabrück-Fledder",
+    "id": 1279333890
+  },
+  {
+    "name": "FitX Paderborn-Südring",
+    "id": 2665991720
+  },
+  {
+    "name": "FitX Ratingen-West",
+    "id": 1375227230
+  },
+  {
+    "name": "FitX Regensburg-Reinhausen",
+    "id": 2086852960
+  },
+  {
+    "name": "FitX Remscheid-Süd",
+    "id": 1331121560
+  },
+  {
+    "name": "FitX Rostock-Südstadt",
+    "id": 1293538000
+  },
+  {
+    "name": "FitX Saarbrücken-St. Johann",
+    "id": 1585381660
+  },
+  {
+    "name": "FitX Siegen-Mitte",
+    "id": 1656700190
+  },
+  {
+    "name": "FitX Troisdorf-Mitte",
+    "id": 1585459230
+  },
+  {
+    "name": "FitX Ulm",
+    "id": 1656354360
+  },
+  {
+    "name": "FitX Unna",
+    "id": 1210815870
+  },
+  {
+    "name": "FitX Viersen",
+    "id": 1373356340
+  },
+  {
+    "name": "FitX Wetzlar-Neustadt",
+    "id": 1585289390
+  },
+  {
+    "name": "FitX Witten-Mitte",
+    "id": 1579415920
+  },
+  {
+    "name": "FitX Worms-Innenstadt Süd",
+    "id": 1561099930
+  },
+  {
+    "name": "FitX Wuppertal-Barmen",
+    "id": 1332250240
+  },
+  {
+    "name": "FitX Wuppertal-Elberfeld",
+    "id": 3234135490
+  },
+  {
+    "name": "FitX Wuppertal-Langerfeld",
+    "id": 1336611340
+  },
+  {
+    "name": "FitX Wuppertal-Vohwinkel",
+    "id": 1343520670
+  },
+  {
+    "name": "Verwaltung",
+    "id": 1210378750
+  }
+]

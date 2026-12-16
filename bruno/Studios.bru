@@ -1,0 +1,21 @@
+meta {
+  name: Studios
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/studios
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+docs {
+  List all FitX studios as name and ID pairs, using the server-side session.
+  The IDs are the `studio` query parameter values for the utilization routes.
+  Refresh the committed gyms.json with: curl -s {{baseUrl}}/studios > gyms.json
+}

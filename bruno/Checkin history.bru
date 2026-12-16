@@ -1,0 +1,30 @@
+meta {
+  name: Checkin history
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/checkin/history
+  body: none
+  auth: none
+}
+
+params {
+  query {
+    from: 2024-12-11
+    to: 2026-12-11
+  }
+}
+
+headers {
+  Accept: application/json
+}
+
+docs {
+  Account check-in history for the from/to date range (YYYY-MM-DD). The `from`
+  date must not be earlier than the earliest possible date (see the
+  "Earliest checkin date" request), otherwise FitX returns an internal error.
+  Uses the server-side session; set FITX_USERNAME and FITX_PASSWORD (or
+  FITX_SESSION) on the server, not here.
+}

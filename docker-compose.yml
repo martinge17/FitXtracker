@@ -1,0 +1,10 @@
+name: FitX
+services:
+  fitx:
+    image: ghcr.io/martinge17/fitxexporter:latest
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - 8000:8000

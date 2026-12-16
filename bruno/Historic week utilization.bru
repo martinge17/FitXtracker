@@ -1,0 +1,28 @@
+meta {
+  name: Historic week utilization
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/studios/:studio/utilization/historic/week
+  body: none
+  auth: none
+}
+
+params {
+  path {
+    studio: 1292144220
+  }
+}
+
+headers {
+  Accept: application/json
+}
+
+docs {
+  Fetch historical utilization grouped by weekday for the studio given by the
+  `studio` path parameter. Uses the same server-side session as today's
+  endpoint. Set FITX_USERNAME and FITX_PASSWORD on the server for automatic
+  login and renewal, or supply FITX_SESSION manually.
+}

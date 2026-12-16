@@ -1,0 +1,29 @@
+meta {
+  name: Today utilization
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/studios/:studio/utilization/today
+  body: none
+  auth: none
+}
+
+params {
+  path {
+    studio: 1292144220
+  }
+}
+
+headers {
+  Accept: application/json
+}
+
+docs {
+  Fetch today's hourly utilization for the studio given by the `studio` path
+  parameter (numeric FitX studio ID; see the Studios request or gyms.json).
+  The server logs in and renews its session automatically using
+  FITX_USERNAME and FITX_PASSWORD from its environment; FITX_SESSION is also
+  supported. Configure credentials on the server, not here.
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:best-practices"
+  ],
+  "minimumReleaseAge": "2 days",
+  "vulnerabilityAlerts": {
+    "enabled": true
+  },
+  "osvVulnerabilityAlerts": true,
+  "rangeStrategy": "pin",
+  "prConcurrentLimit": 5,
+  "lockFileMaintenance": {
+     "enabled": true
+  },
+  "postUpdateOptions": ["uvLock"],
+  "packageRules": [
+    {
+      "description": "pep621 with postUpdateOptions uvLock already updates uv.lock; disable the uv manager to avoid duplicate PRs.",
+      "matchManagers": ["uv"],
+      "enabled": false
+    },
+    {
+      "matchManagers": ["pep621"],
+      "matchPackageNames": ["fastapi"],
+      "groupName": "Python dependency: fastapi"
+    },
+    {
+      "matchManagers": ["pep621"],
+      "matchPackageNames": ["httpx"],
+      "groupName": "Python dependency: httpx"
+    },
+    {
+      "matchManagers": ["pep621"],
+      "matchPackageNames": ["pydantic"],
+      "groupName": "Python dependency: pydantic"
+    },
+    {
+      "matchManagers": ["pep621"],
+      "matchPackageNames": ["uvicorn"],
+      "groupName": "Python dependency: uvicorn"
+    },
+    {
+      "matchManagers": ["pep621"],
+      "matchPackageNames": ["uv_build"],
+      "groupName": "Python dependency: uv_build"
+    },
+    {
+      "description": "The project and uv.lock require Python 3.15.x only; never propose 3.16+.",
+      "matchManagers": ["pyenv", "pep621", "uv"],
+      "matchPackageNames": ["python"],
+      "allowedVersions": "/^3\\.15\\./",
+      "groupName": "Python runtime"
+    },
+    {
+      "description": "Base-image tags are series-pinned (3.15-slim-trixie, base-debian13), so digest updates stay on Python 3.15 / Debian 13.",
+      "matchManagers": ["docker"],
+      "matchPackageNames": ["library/python", "distroless/base-debian13"],
+      "pinDigests": true
+    }
+  ]
+}

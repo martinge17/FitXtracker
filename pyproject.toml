@@ -1,0 +1,45 @@
+[project]
+name = "fitxtracker"
+version = "0.1.0"
+description = "Local API for FitX studio utilization"
+readme = "README.md"
+authors = [
+    { name = "martinge17", email = "53666932+martinge17@users.noreply.github.com" }
+]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["fitx", "gym", "utilization", "fastapi"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: FastAPI",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Utilities",
+]
+requires-python = ">=3.15,<3.16"
+dependencies = [
+    "fastapi==0.162.0",
+    "httpx==0.28.1",
+    "pydantic==2.14.2",
+    "uvicorn==0.54.0",
+]
+
+[project.scripts]
+fitxtracker = "fitxtracker:main"
+
+[project.urls]
+Repository = "https://github.com/martinge17/fitxexporter"
+Issues = "https://github.com/martinge17/fitxexporter/issues"
+Changelog = "https://github.com/martinge17/fitxexporter/blob/main/CHANGELOG.md"
+
+[tool.ruff]
+target-version = "py315"
+
+[build-system]
+requires = ["uv_build==0.13.9"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff==0.17.3",
+]

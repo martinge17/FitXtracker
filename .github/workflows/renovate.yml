@@ -25,7 +25,7 @@ jobs:
           persist-credentials: false
 
       - name: Run Renovate
-        uses: renovatebot/renovate@a461cd320bc25e7fabbeafb06e0914d388c5aef6 # 45.38.0
+        uses: renovatebot/github-action@cd01a7e29b5091242878d716318b19d554f7ee30 # v48.0.3
         with:
           configurationFile: renovate.jsonc
           token: ${{ secrets.RENOVATE_TOKEN }}

@@ -25,6 +25,7 @@ ENV PYTHONUNBUFFERED=1 \
     LD_LIBRARY_PATH=/usr/local/lib
 COPY --from=python-base /usr/local /usr/local
 WORKDIR /app
+USER 65532:65532
 COPY --from=build /app/.venv /app/.venv
 # Fail the build if the distroless runtime is missing a library Python needs.
 RUN ["/app/.venv/bin/python", "-c", "import ssl, httpx, fastapi, uvicorn"]
